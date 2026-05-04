@@ -1,0 +1,11 @@
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.csproj.AssemblyReference.cache
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.Form1.resources
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.Properties.Resources.resources
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.csproj.GenerateResource.cache
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\bin\Debug\SinemaOtomasyonu.exe.config
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\bin\Debug\SinemaOtomasyonu.exe
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\bin\Debug\SinemaOtomasyonu.pdb
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.exe
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.pdb
+C:\Users\maran\source\repos\SinemaOtomasyonu\SinemaOtomasyonu\obj\Debug\SinemaOtomasyonu.exe.config
